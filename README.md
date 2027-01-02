@@ -5,21 +5,12 @@
   <img src="images/work-light.webp" width="100%" alt="ภาพจากสี่โปรเจกต์ของ Remote55 ได้แก่ TreeQ, ไม่ต้องโทรมา, OpenClaw และ AntacinnHelp">
 </picture>
 
-<table>
-  <tr>
-    <td><a href="https://github.com/Remote55/treeq">TreeQ</a></td>
-    <td>รับสแกนเลเซอร์ของป่า แยกออกเป็นรายต้น แล้วประมาณชีวมวลกับคาร์บอน ตรวจกับต้นไม้ที่โค่นลงมาวัดจริง 126 ต้น</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Remote55/mai-tong-tho-ma">ไม่ต้องโทรมา</a></td>
-    <td>บอท LINE เตือนข้อความหลอกลวง กับป้าสมจิตที่รับสายมิจฉาชีพแล้วคุยถ่วงเวลาไปเรื่อยๆ</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Remote55/openclaw">OpenClaw</a></td>
-    <td>เว็บค้นหาโรงแรมที่ว่างในโตเกียว กรุงเทพฯ ปารีส และหาดใหญ่ ใช้ได้ทั้งไทยและอังกฤษ</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Remote55/antacinn-help">AntacinnHelp</a></td>
-    <td>แอปแผนที่ที่เตือนก่อนขับไปถึงจุดเสี่ยงในหาดใหญ่และเมืองสงขลา</td>
-  </tr>
-</table>
+งานที่ทำระหว่างเรียน มีทั้งส่งอาจารย์ ส่งประกวด และที่ยังทำต่ออยู่
+
+**[AntacinnHelp](https://github.com/Remote55/antacinn-help)** แผนที่จุดเสี่ยงในหาดใหญ่กับเมืองสงขลา ขับเข้าใกล้แล้วมีเสียงเตือน [เปิดลองได้เลย](https://remote55.github.io/antacinn-help/)
+
+**[TreeQ](https://github.com/Remote55/treeq)** วัดต้นไม้จากไฟล์สแกนเลเซอร์ แล้วประมาณว่าแต่ละต้นเก็บคาร์บอนไว้เท่าไร [ดูตัวอย่างบนเว็บ](https://treeqcarbon.vercel.app)
+
+**[ไม่ต้องโทรมา](https://github.com/Remote55/mai-tong-tho-ma)** บอท LINE ไว้เช็กข้อความหลอกลวง กับป้าสมจิต AI ที่รับสายมิจฉาชีพแทนแล้วชวนคุยไปเรื่อยๆ
+
+**[OpenClaw](https://github.com/Remote55/openclaw)** เว็บหาโรงแรมในโตเกียว กรุงเทพฯ ปารีส และหาดใหญ่ ทำกับเพื่อนอีกสองคน ตอนนี้ยังใช้ราคาทดสอบอยู่
